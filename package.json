@@ -1,9 +1,12 @@
 {
-  "name": "@niledatabase/nile-mcp-server",
+  "name": "@iflow-mcp/nile-mcp-server",
   "version": "1.6.0-alpha.1",
   "description": "Nile MCP Server Implementation",
   "main": "dist/index.js",
   "type": "module",
+  "bin": {
+    "nile-mcp-server": "dist/index.js"
+  },
   "scripts": {
     "prebuild": "rm -rf dist",
     "build": "tsc",
